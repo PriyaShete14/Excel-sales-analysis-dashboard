@@ -17,7 +17,7 @@ An interactive sales analysis dashboard developed using Microsoft Excel to analy
 - Create an interactive dashboard for better data understanding.
 
 ## Dashboard Preview
-<!-- Add your dashboard screenshot here -->
+![Excel Sales Dashboard](Sales-analytics.png)
 
 ## Key Learnings
 - Data organization and cleaning.
